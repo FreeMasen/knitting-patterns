@@ -8,6 +8,13 @@
 - Mk1: Make 1 stitch by pulling up a new stitch from between two stitches on the row below with the
   left needle and knit
 
+## Needs
+
+- 3.75mm DP or Magic Loop
+- Medium Weight Yarn (4)
+- Scrap yarn for reserving the thumb gusset
+- Extra 3.75mm DP or cable needle
+
 ## Pattern
 
 Cast on 42 stitches using the long tail method
