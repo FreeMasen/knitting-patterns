@@ -55,7 +55,7 @@ Cast on 42 stitches using the long tail method
 
 ### Finger Cuff
 
-- **27-31** (K1tbl P1)*
+- **27-36** (K1tbl P1)*
 
 Bind off in pattern
 
